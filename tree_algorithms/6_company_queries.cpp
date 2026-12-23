@@ -32,7 +32,7 @@ int main()
                 boss[emp][level] = boss[intermediate_boss][level - 1];
         }
     }
-
+    
     // Processing queries
     for (int i = 0; i < q; i++)
     {
